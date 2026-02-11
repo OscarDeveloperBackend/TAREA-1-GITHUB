@@ -14,3 +14,7 @@ Aplicaciones desarrolladas
 
 -Acortador de URL (Backend)
 -Acortador de URL (Fronted)
+
+Experiencia Previa
+
+-Tuve una pasantia como Desarrollador Web en un sistma (LMS).
