@@ -9,3 +9,8 @@ Lenguajes de domini:
 -Java Script
 -PHP
 -Python
+
+Aplicaciones desarrolladas
+
+-Acortador de URL (Backend)
+-Acortador de URL (Fronted)
