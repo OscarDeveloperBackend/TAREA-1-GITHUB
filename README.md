@@ -1,0 +1,11 @@
+Nombre: Oscar Antonio Mallma Castillo
+Edad: 23
+Carrera: Ingenieria de Software IA
+
+Habilidades de programacion
+Cuento con conocimientos en software tanto en el area de backend y frotned
+
+Lenguajes de domini:
+-Java Script
+-PHP
+-Python
